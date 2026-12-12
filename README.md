@@ -8,7 +8,7 @@
 
 ## About Me 
 
--  **BSUIR**, Software Engineering + Business Analysis (2nd year)
+-  **BSUIR**, Software Engineering + Business Analysis 
 -  10 years of professional sports → discipline, teamwork, stress resistance
 
 
